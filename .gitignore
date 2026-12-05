@@ -1,0 +1,5 @@
+*.exe
+*.bak
+*.zip
+build/release/
+build/backup-*/
